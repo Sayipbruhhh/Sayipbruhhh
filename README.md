@@ -1,4 +1,4 @@
-# Hey, I'm Sayipbruhhh 👋
+# Hey, I'm Pranad 👋
 
 *Pranad Kumar · Developer & Builder*
 
